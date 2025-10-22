@@ -1,0 +1,4 @@
+#runs out of torpedos
+GT4500,1,0,1,0
+TORPEDO,All
+TORPEDO,ALL
